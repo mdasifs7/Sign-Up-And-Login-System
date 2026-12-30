@@ -1,0 +1,9 @@
+*.class
+*.log
+*.war
+.idea/
+*.iml
+build/
+target/
+.DS_Store
+Thumbs.db
