@@ -3,7 +3,7 @@
 
 	if(!Boolean.TRUE.equals(loggedIn))
 	{
-		response.sendRedirect("login.html");
+		response.sendRedirect("logIn.html");
 		return;
 
 	}
